@@ -4,9 +4,6 @@
   "trailingComma": "all",
   "sortPackageJson": false,
   "ignorePatterns": [
-    ".changeset/README.md",
-    "packages/rrweb-player/.svelte-kit/generated/*",
-    "packages/rrweb-player/.svelte-kit/ambient.d.ts",
-    "packages/rrweb-player/.svelte-kit/non-ambient.d.ts"
+    ".changeset/README.md"
   ]
 }
